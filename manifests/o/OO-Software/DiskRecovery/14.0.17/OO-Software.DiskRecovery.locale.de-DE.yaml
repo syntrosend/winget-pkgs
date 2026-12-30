@@ -1,0 +1,27 @@
+# Created using wingetcreate 1.6.1.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.10.0.schema.json
+
+PackageIdentifier: OO-Software.DiskRecovery
+PackageVersion: 14.0.17
+PackageLocale: de-DE
+Publisher: O&O Software GmbH
+PublisherUrl: https://www.oo-software.com
+PublisherSupportUrl: https://www.oo-software.com/de/support
+PrivacyUrl: https://www.oo-software.com/de/company/privacy
+Author: O&O Software GmbH
+PackageName: O&O DiskRecovery
+PackageUrl: https://www.oo-software.com/de/products/oodiskrecovery
+License: Proprietary
+LicenseUrl: https://docs.oo-software.com/de/eula-3
+Copyright: (c) O&O Software GmbH.  All rights reserved.
+CopyrightUrl: https://www.oo-software.com/contact
+ShortDescription: Stellt gelöschte Dateien von Festplatten, Partitionen und USB-Sticks wieder her, auch nach dem Leeren des Papierkorbs oder dem Formatieren.
+Description: O&O DiskRecovery findet und rettet gelöschte Dateien, zum Beispiel nach dem Leeren des Papierkorbs oder dem Formatieren des falschen Laufwerks. Durchsucht werden Festplatten, Partitionen und USB-Sticks. Drei Suchalgorithmen ergänzen sich, von der schnellen Suche bis zur sektorbasierten Tiefensuche. Über 400 Dateitypen werden erkannt. Gefundene Dateien lassen sich vor der Wiederherstellung in einer Vorschau ansehen, etwa JPG, BMP, TIF, XML und TXT. Zeigt ein Datenträger bereits ernste Probleme, kann eine mit O&O DiskImage erstellte Imagesicherung als Quelle dienen. Die Instant-Installation läuft von einem Wechseldatenträger und vermeidet eine vollständige Installation, die auf dem betroffenen Rechner rettbare Daten überschreiben könnte.
+Tags:
+- Datenrettung
+- Datenwiederherstellung
+- Gelöschte Dateien wiederherstellen
+- Undelete
+- Tiefensuche
+ManifestType: locale
+ManifestVersion: 1.10.0

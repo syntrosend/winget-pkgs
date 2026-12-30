@@ -1,0 +1,27 @@
+# Created using wingetcreate 1.6.1.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.10.0.schema.json
+
+PackageIdentifier: OO-Software.DiskRecovery
+PackageVersion: 14.0.17
+PackageLocale: en-US
+Publisher: O&O Software GmbH
+PublisherUrl: https://www.oo-software.com
+PublisherSupportUrl: https://www.oo-software.com/en/support
+PrivacyUrl: https://www.oo-software.com/en/company/privacy
+Author: O&O Software GmbH
+PackageName: O&O DiskRecovery
+PackageUrl: https://www.oo-software.com/en/products/oodiskrecovery
+License: Proprietary
+LicenseUrl: https://docs.oo-software.com/en/eula-3
+Copyright: (c) O&O Software GmbH.  All rights reserved.
+CopyrightUrl: https://www.oo-software.com/contact
+ShortDescription: Recovers deleted files from hard drives, partitions and USB sticks, even after emptying the Recycle Bin or formatting.
+Description: O&O DiskRecovery finds and recovers deleted files, for example after emptying the Recycle Bin or formatting the wrong drive. Hard drives, partitions and USB sticks can be searched. Three search algorithms complement each other, from a quick search to a sector-based deep search. Over 400 file types are recognized. Found files can be previewed before recovery, for example JPG, BMP, TIF, XML and TXT. If a drive already shows serious problems, an image backup created with O&O DiskImage can serve as the source. The instant installation runs from a removable drive and avoids a full installation that could overwrite recoverable data on the affected computer.
+Tags:
+- Data Recovery
+- File Recovery
+- Undelete
+- Recover Deleted Files
+- Deep Scan
+ManifestType: defaultLocale
+ManifestVersion: 1.10.0
